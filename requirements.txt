@@ -1,0 +1,14 @@
+langgraph
+langchain
+langchain-openai
+langchain-core
+fastapi
+uvicorn
+pydantic
+python-dotenv
+pandas
+scikit-learn
+pytest
+openml
+shap
+matplotlib
